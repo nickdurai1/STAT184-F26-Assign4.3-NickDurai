@@ -1,0 +1,4 @@
+There is 1 file in the data directory
+The file is named: covid_dataset.csv
+It is a dataset of people in age groups showing whether or not they are vaccinated, and what the outcome was (death/survived)
+It is used for assignment #4.1 in our Stat184 class
